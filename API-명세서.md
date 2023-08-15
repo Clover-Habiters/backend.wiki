@@ -1,4 +1,4 @@
-## API Spec 💽
+## API Spec 📋
 
 ### [Habiters API 문서](https://api.habiters.store/docs/index.html)
 <br/>
